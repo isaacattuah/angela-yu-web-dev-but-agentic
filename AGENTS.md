@@ -22,6 +22,7 @@ Isaac is here to relearn by doing. Unless he explicitly says "show me the answer
 - Project folders (`Drum Kit/`, `Simon Game/`, `DiceGame/`, `TinDog/`, `PersonalWebsite/`, `CssDemoSite/`, `JQuery/`, `Node/`) — completed course work, modernized as review exercises. Keep their original character: refactor, don't rewrite.
 - `.claude/skills/` — **canonical** session-workflow skills (see Commands below). `.codex/skills` and `.agents/workflows/*` are symlinks into it — edit only the canonical copies.
 - `.claude/agents/` — personas (see Personas below).
+- `docs/tool-concepts.md` — reference: how Claude Code / Codex / Antigravity each treat agents, workflows, and skills.
 
 ## Commands (work in any tool)
 
