@@ -1,0 +1,56 @@
+# Progress Tracker
+
+> Source of truth for Isaac's learning state. `/standup` reads this; `/quiz` and `/wrapup` update it.
+
+## Status
+
+- **Course:** 237 / 386 lectures (~61%)
+- **Current phase:** Phase 0 — Review by modernizing
+- **Last session:** 2026-07-18 — Set up the agentic learning workspace (git, curriculum, skills, agents). No coding yet.
+- **Next up:** Run `/standup` → Phase 0, exercise 1: modernize Drum Kit to modern JS.
+
+## Phase roadmap
+
+- [ ] **Phase 0 — Review by modernizing** → [curriculum/phase-0-review.md](curriculum/phase-0-review.md)
+- [ ] **Phase 1 — APIs & fetch** → [curriculum/phase-1-apis.md](curriculum/phase-1-apis.md)
+- [ ] **Phase 2 — React** → [curriculum/phase-2-react.md](curriculum/phase-2-react.md)
+- [ ] **Phase 3 — Testing** → [curriculum/phase-3-testing.md](curriculum/phase-3-testing.md)
+- [ ] **Phase 4 — Databases & auth** → [curriculum/phase-4-data-auth.md](curriculum/phase-4-data-auth.md)
+- [ ] **Phase 5 — Ship it** → [curriculum/phase-5-ship.md](curriculum/phase-5-ship.md)
+
+## Course modules
+
+### Done (lectures 1–~237)
+- [x] HTML fundamentals — `CssDemoSite`, `PersonalWebsite`
+- [x] CSS: box model, selectors, layout — `CssDemoSite`, `PersonalWebsite`
+- [x] Bootstrap — `TinDog`
+- [x] JavaScript + DOM — `DiceGame`, `Drum Kit`
+- [x] jQuery — `JQuery`, `Simon Game`
+- [x] Node.js basics — `Node/Native Modules`, `Node/NPM`, `Node/QR Code Project`
+- [x] Express: routing, HTTP verbs, middleware — `Node/Express Server`, `Node/Postman`, `Node/Middleware`
+- [x] EJS templating + partials — `Node/EJS` (incl. Band Generator)
+- [x] Basic auth-flavored middleware — `Node/Secrets Website`
+
+### Remaining (~149 lectures)
+- [ ] APIs: `fetch`, JSON, axios, public APIs
+- [ ] Git & GitHub workflow (practiced continuously via branch-per-exercise here)
+- [ ] PostgreSQL + persistence
+- [ ] Authentication: sessions, bcrypt, passport, OAuth
+- [ ] React: components, props, state, hooks
+- [ ] Deployment (servers, not just static)
+- [ ] ~~Web3~~ (skipping — not relevant to goals)
+
+## Weak spots (quiz log)
+
+_`/quiz` appends dated entries here when answers reveal gaps._
+
+## Session log
+
+| Date | Branch | What happened |
+|---|---|---|
+| 2026-07-18 | main | Workspace setup: git init, CLAUDE.md, curriculum, skills, agents |
+
+## Reference
+
+- [STUDY-GUIDE.md](STUDY-GUIDE.md) — detailed per-project assessment + HarnessAmp contributor path
+- [ANGELA_YU_PROGRESS_STUDY_GUIDE.md](ANGELA_YU_PROGRESS_STUDY_GUIDE.md) — earlier progress review
