@@ -25,7 +25,7 @@ On branch `phase-0/dicegame-modern`:
 ### 3. README review exercise
 On branch `phase-0/readmes`:
 - Write a `README.md` for Drum Kit, DiceGame, and Simon Game: what it does, how to run it, what course concepts it demonstrates, one thing you'd do differently today.
-- Claude reviews each for technical accuracy — writing them is the recall exercise.
+- Your agent reviews each for technical accuracy — writing them is the recall exercise.
 - **Definition of done:** three READMEs merged; you didn't need to peek at the code more than twice per README.
 
 ## Quiz topics for this phase

@@ -1,6 +1,14 @@
 # Progress Tracker
 
-> Source of truth for Isaac's learning state. `/standup` reads this; `/quiz` and `/wrapup` update it.
+> Source of truth for the learner's identity and state. `/standup` reads this; `/quiz` and `/wrapup` update it.
+> **Forked this repo?** Run `welcome` to replace this profile and progress with yours.
+
+## Learner profile
+
+- **Name:** Isaac Attuah — repo author · [isaacattuah.com](https://isaacattuah.com)
+- **Background:** Working through Angela Yu's bootcamp on and off since 2018; shipped a personal site via GitHub Pages; solid through Node/Express/EJS but out of practice.
+- **Goal:** Broad relearning for the agentic era — modernize old projects, build the remaining course topics, practice contributor workflow throughout.
+- **Tools:** Claude Code, Codex, Antigravity.
 
 ## Status
 

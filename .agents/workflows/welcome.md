@@ -1,0 +1,1 @@
+../../.claude/skills/welcome/SKILL.md
