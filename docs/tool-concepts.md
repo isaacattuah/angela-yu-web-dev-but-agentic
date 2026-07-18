@@ -45,6 +45,23 @@ Rules are *passive personality*, skills are *on-demand knowledge*, workflows are
 
 Editing rule: **only edit canonical files** (`AGENTS.md`, `.claude/skills/`, `.claude/agents/`) — never the symlinks.
 
+## The symlink layer, explained
+
+A symlink is a tiny file whose content is a path; the OS transparently redirects any program that opens it. One physical copy of each instruction file, several names — drift is impossible by construction.
+
+```
+CLAUDE.md ──────────────────► AGENTS.md                          (rename only)
+.codex/skills ──────────────► .claude/skills                     (whole-directory: Codex wants the same layout)
+.agents/workflows/<name>.md ► .claude/skills/<name>/SKILL.md     (per-file: Antigravity wants flat <command>.md files)
+```
+
+- The three shapes match how much layout adaptation each tool needs. The directory link makes Codex future-proof (new skills appear automatically); Antigravity needs one new link per new skill:
+  `ln -s ../../.claude/skills/<name>/SKILL.md .agents/workflows/<name>.md`
+- All targets are **relative paths**, so the repo can be renamed, moved, or cloned and the links survive.
+- Git stores symlinks natively (mode `120000` = the target path as content); clones on macOS/Linux reproduce them exactly. Windows needs Developer Mode / `core.symlinks=true`. GitHub's web UI shows a link as its path text — that's normal.
+- **Failure mode to watch:** editors/tools that save by write-new-then-rename replace the *link* with a real file, silently forking the copies. Git flags this as a `typechange` in `git status`. Audit anytime with `ls -l CLAUDE.md .codex .agents/workflows` — every entry should show `->`.
+- Why not alternatives: copies+sync scripts drift the moment the script is forgotten; hard links aren't preserved by git and break invisibly; include-directives aren't a cross-tool standard.
+
 ## Gotchas
 
 - The three personas run with real isolation (read-only tools, separate context) **only in Claude Code**. In Codex/Antigravity the persona is honor-system — the model reads the file and plays the role, but nothing enforces "read-only". Fine for a solo learning repo; matters for anything with teeth.
