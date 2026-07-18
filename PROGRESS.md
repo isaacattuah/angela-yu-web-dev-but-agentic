@@ -59,6 +59,7 @@ _`/quiz` appends dated entries here when answers reveal gaps._
 | 2026-07-18 | main | Workspace setup: git init, CLAUDE.md, curriculum, skills, agents (Claude Code) |
 | 2026-07-18 | main | Multi-tool setup: AGENTS.md canonical, symlinks for Claude Code/Codex/Antigravity (Claude Code) |
 | 2026-07-18 | main | Learned symlinks hands-on (kernel redirect, write-through, rename-clobber) → docs/symlinks.md (Claude Code) |
+| 2026-07-18 | main | Made fork-friendly (welcome skill, README, MIT) and published to github.com/isaacattuah/angela-yu-web-dev-but-agentic (Claude Code) |
 
 ## Reference
 
