@@ -47,7 +47,7 @@ Editing rule: **only edit canonical files** (`AGENTS.md`, `.claude/skills/`, `.c
 
 ## The symlink layer, explained
 
-A symlink is a tiny file whose content is a path; the OS transparently redirects any program that opens it. One physical copy of each instruction file, several names — drift is impossible by construction.
+A symlink is a tiny file whose content is a path; the OS transparently redirects any program that opens it. One physical copy of each instruction file, several names — drift is impossible by construction. (Concept deep-dive: [symlinks.md](symlinks.md).)
 
 ```
 CLAUDE.md ──────────────────► AGENTS.md                          (rename only)
