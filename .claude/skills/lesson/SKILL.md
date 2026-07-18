@@ -13,6 +13,6 @@ Structure every lesson as:
 2. **Explain** — the concept in plain language, ≤10 sentences, with one minimal illustrative snippet (generic, never the exercise's solution).
 3. **Check** — 2–3 guided questions, one at a time. Wait for his answer before the next; correct misconceptions by asking a narrower question, not by lecturing.
 4. **Exercise** — a small task in this repo applying the concept, with a definition of done. He writes the code.
-5. **Review** — when he shares his attempt, review against the concept. Hints escalate per CLAUDE.md tiers; full solution only if he explicitly asks.
+5. **Review** — when he shares his attempt, review against the concept. Hints escalate per AGENTS.md tiers; full solution only if he explicitly asks.
 
 Afterwards, if the lesson exposed a gap, append it to the "Weak spots" section of `PROGRESS.md` with today's date.

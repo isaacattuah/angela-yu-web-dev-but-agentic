@@ -48,7 +48,8 @@ _`/quiz` appends dated entries here when answers reveal gaps._
 
 | Date | Branch | What happened |
 |---|---|---|
-| 2026-07-18 | main | Workspace setup: git init, CLAUDE.md, curriculum, skills, agents |
+| 2026-07-18 | main | Workspace setup: git init, CLAUDE.md, curriculum, skills, agents (Claude Code) |
+| 2026-07-18 | main | Multi-tool setup: AGENTS.md canonical, symlinks for Claude Code/Codex/Antigravity (Claude Code) |
 
 ## Reference
 
