@@ -14,8 +14,8 @@
 
 - **Course:** 237 / 386 lectures (~61%)
 - **Current phase:** Phase 0 — Review by modernizing
-- **Last session:** 2026-07-18 — Set up the agentic learning workspace (git, curriculum, skills, agents). No coding yet.
-- **Next up:** Run `/standup` → Phase 0, exercise 1: modernize Drum Kit to modern JS.
+- **Last session:** 2026-07-22 — Built and merged the JokeAPI capstone (Express/Axios/EJS) on `phase-1/jokeapi-capstone`.
+- **Next up:** `phase-0/drum-kit-modern` is still open (var→const, arrow functions, and switch→Map are done; the ES-modules split is the one remaining item before it can merge). Finish that, or continue with the formal Phase 1 exercises (weather-app, echo-api) in `curriculum/phase-1-apis.md`.
 
 ## Phase roadmap
 
@@ -60,6 +60,8 @@ _`/quiz` appends dated entries here when answers reveal gaps._
 | 2026-07-18 | main | Multi-tool setup: AGENTS.md canonical, symlinks for Claude Code/Codex/Antigravity (Claude Code) |
 | 2026-07-18 | main | Learned symlinks hands-on (kernel redirect, write-through, rename-clobber) → docs/symlinks.md (Claude Code) |
 | 2026-07-18 | main | Made fork-friendly (welcome skill, README, MIT) and published to github.com/isaacattuah/angela-yu-web-dev-but-agentic (Claude Code) |
+| 2026-07-21 | phase-0/drum-kit-modern | Drum Kit: var→const, handleClick→arrow function (fixed `this`/declaration-order bugs along the way), switch→Map. ES-modules split still open. (Claude Code) |
+| 2026-07-22 | phase-1/jokeapi-capstone → main | Built Angela Yu's JokeAPI capstone (Express/Axios/EJS, spec'd via spec-writer agent): form→joke flow, single/twopart joke handling, validation, error handling, README. Merged. Renamed `Projects/` → `API/` for section-name folder convention. (Claude Code) |
 
 ## Reference
 
