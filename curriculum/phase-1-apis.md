@@ -7,14 +7,14 @@ Watch Angela Yu's API section (fetch/axios, public APIs) alongside this phase.
 
 ## Exercises
 
-### 1. Weather (or quote) lookup page — `Projects/weather-app/`
+### 1. Weather (or quote) lookup page — `API/weather-app/`
 Branch `phase-1/weather-app`. Plain HTML + JS, no framework.
 - One input (city), one button; on click, `fetch` a free API and render the result.
 - Handle all three states explicitly: **loading**, **error** (distinguish "failed to fetch" from HTTP 4xx/5xx), and **success**.
 - Use `async`/`await`, not `.then` chains.
 - **Definition of done:** you can unplug wifi, type a bad city, and type a good city, and get three visibly different, correct states.
 
-### 2. Your own API with CORS — `Projects/echo-api/`
+### 2. Your own API with CORS — `API/echo-api/`
 Branch `phase-1/echo-api`. Express server with:
 - `POST /echo` → returns `{ received: <body>, at: <timestamp> }`.
 - Working CORS: the three headers + `OPTIONS` preflight handling, so the Week-1 page (served from a different origin) can call it.

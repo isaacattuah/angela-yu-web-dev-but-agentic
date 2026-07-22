@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>A Joke For You</title>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <h1>A Joke For You</h1>
+  <% if (typeof error !== "undefined" && error) { %>
+    <p class="error"><%= error %></p>
+  <% } %>
+  <form action="/joke" method="POST">
+    <label for="name">What's your name?</label>
+    <input type="text" id="name" name="name" placeholder="Enter your name" required>
+    <button type="submit">Get My Joke</button>
+  </form>
+</body>
+</html>
