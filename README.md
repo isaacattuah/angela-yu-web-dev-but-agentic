@@ -28,7 +28,7 @@ One canonical set of files; each tool's entry point is a symlink:
 |---|---|
 | Claude Code | `CLAUDE.md → AGENTS.md`, skills in `.claude/skills/` |
 | Codex CLI | `AGENTS.md` natively, `.codex/skills → .claude/skills` |
-| Antigravity | `AGENTS.md` natively, `.agents/workflows/* → SKILL.md files` |
+| Antigravity | `AGENTS.md` natively, `.agents/skills → .claude/skills`, `.agents/workflows/* → SKILL.md files` |
 
 Why it's built this way: [docs/tool-concepts.md](docs/tool-concepts.md). How the symlinks work: [docs/symlinks.md](docs/symlinks.md).
 

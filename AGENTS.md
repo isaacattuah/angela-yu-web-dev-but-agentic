@@ -22,7 +22,7 @@ The learner is here to learn by doing. Unless they explicitly say "show me the a
 - `curriculum/` — one brief per phase: goals, exercises, definition of done.
 - `STUDY-GUIDE.md`, `ANGELA_YU_PROGRESS_STUDY_GUIDE.md` — the original author's deep-dive assessments; reference only, don't update.
 - Project folders (`Drum Kit/`, `Simon Game/`, `DiceGame/`, `TinDog/`, `PersonalWebsite/`, `CssDemoSite/`, `JQuery/`, `Node/`) — completed course work, modernized as review exercises. Keep their original character: refactor, don't rewrite.
-- `.claude/skills/` — **canonical** session-workflow skills (see Commands below). `.codex/skills` and `.agents/workflows/*` are symlinks into it — edit only the canonical copies.
+- `.claude/skills/` — **canonical** session-workflow skills (see Commands below). `.codex/skills`, `.agents/skills`, and `.agents/workflows/*` are symlinks into it — edit only the canonical copies.
 - `.claude/agents/` — personas (see Personas below).
 - `docs/tool-concepts.md` — reference: how Claude Code / Codex / Antigravity each treat agents, workflows, and skills. `docs/symlinks.md` — how the symlink layer works.
 

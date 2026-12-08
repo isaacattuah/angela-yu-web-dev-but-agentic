@@ -1,6 +1,6 @@
 # Phase 5 — Ship It
 
-**Goal:** Deployment and contributor polish. You've shipped static sites (isaacattuah.com); now ship a server + database, and package the whole journey as portfolio evidence.
+**Goal:** Deployment and contributor polish. Move beyond static hosting by shipping a server + database, and package the whole journey as portfolio evidence.
 
 ## Exercises
 
@@ -10,11 +10,11 @@
 - **Definition of done:** a stranger can open the URL, register, and file an issue.
 
 ### 2. Portfolio pass — branch `phase-5/portfolio`
-- Top-level README for this repo telling the 2018→now story with links to each project.
-- Update isaacattuah.com to link the deployed bug tracker.
+- Top-level README for this repo telling your learning story with links to each project.
+- Link the deployed bug tracker from your personal site or GitHub profile.
 
 ### 3. Optional: first real contribution
-With testing + fetch + Git workflow in hand, pick a small real repo (HarnessAmp per [STUDY-GUIDE.md](../STUDY-GUIDE.md), or any project you use) and do the loop: run locally → find a small issue → branch → fix → regression test → PR.
+With testing + fetch + Git workflow in hand, pick a small open-source repo or tool you actually use and do the loop: run locally → find a small issue → branch → fix → regression test → PR.
 
 ## Quiz topics
 Environment variables and secrets, what changes between dev and prod (CORS, HTTPS, connection strings), CI basics.

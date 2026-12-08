@@ -39,7 +39,7 @@ Rules are *passive personality*, skills are *on-demand knowledge*, workflows are
 | This repo | Claude Code sees | Codex sees | Antigravity sees |
 |---|---|---|---|
 | `AGENTS.md` | via `CLAUDE.md` symlink | natively | natively |
-| `.claude/skills/*/SKILL.md` | skills → `/standup` etc. | via `.codex/skills` symlink → same skills | via `.agents/workflows/*.md` symlinks → `/standup` etc. |
+| `.claude/skills/*/SKILL.md` | skills → `/standup` etc. | via `.codex/skills` symlink → same skills | via `.agents/skills` symlink (auto-discovered skills) + `.agents/workflows/*.md` symlinks → `/standup` etc. |
 | `.claude/agents/*.md` | real subagents (code-reviewer, rubber-duck, spec-writer) | persona docs — "read and adopt" per AGENTS.md | persona docs — "read and adopt" per AGENTS.md |
 | `PROGRESS.md`, `curriculum/` | plain markdown — identical everywhere | ← | ← |
 
@@ -52,6 +52,7 @@ A symlink is a tiny file whose content is a path; the OS transparently redirects
 ```
 CLAUDE.md ──────────────────► AGENTS.md                          (rename only)
 .codex/skills ──────────────► .claude/skills                     (whole-directory: Codex wants the same layout)
+.agents/skills ─────────────► .claude/skills                     (whole-directory: Antigravity skills)
 .agents/workflows/<name>.md ► .claude/skills/<name>/SKILL.md     (per-file: Antigravity wants flat <command>.md files)
 ```
 
@@ -59,7 +60,7 @@ CLAUDE.md ──────────────────► AGENTS.md   
   `ln -s ../../.claude/skills/<name>/SKILL.md .agents/workflows/<name>.md`
 - All targets are **relative paths**, so the repo can be renamed, moved, or cloned and the links survive.
 - Git stores symlinks natively (mode `120000` = the target path as content); clones on macOS/Linux reproduce them exactly. Windows needs Developer Mode / `core.symlinks=true`. GitHub's web UI shows a link as its path text — that's normal.
-- **Failure mode to watch:** editors/tools that save by write-new-then-rename replace the *link* with a real file, silently forking the copies. Git flags this as a `typechange` in `git status`. Audit anytime with `ls -l CLAUDE.md .codex .agents/workflows` — every entry should show `->`.
+- **Failure mode to watch:** editors/tools that save by write-new-then-rename replace the *link* with a real file, silently forking the copies. Git flags this as a `typechange` in `git status`. Audit anytime with `ls -l CLAUDE.md .codex .agents .agents/workflows` — every entry should show `->`.
 - Why not alternatives: copies+sync scripts drift the moment the script is forgotten; hard links aren't preserved by git and break invisibly; include-directives aren't a cross-tool standard.
 
 ## Gotchas
